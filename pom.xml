@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+        <groupId>cr.ac.una</groupId>
+        <artifactId>una-spring-boot-api</artifactId>
+        <version>1.0.0</version>
+    </parent> 
+    
+	<artifactId>proyecto-base</artifactId>
+	<version>1.0.0</version>
+	<name>proyecto-base</name>
+	<description>Demo project for Spring Boot</description>
+	<repositories>
+        <repository>
+            <id>Central Repo</id>
+            <name>Central Repo</name>
+            <url>https://repo.maven.org/maven2/</url>
+        </repository>
+        <repository>
+            <id>Repositorio CGI</id>
+            <name>Repositorio CGI-releases</name>
+            <url>https://artifactory.una.ac.cr/artifactory/libs-una-cgi/</url>
+        </repository>
+    </repositories>
+	<dependencies>
+	</dependencies>
+	<build>
+		<plugins>
+		</plugins>
+	</build>
+</project>

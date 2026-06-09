@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: proyecto-base
+  cloud:    
+    config:
+      uri: ${CONFIG_SERVER_URI:http://localhost:8888}
+      label: ${CONFIG_BRANCH:develop}
+      fail-fast: true  # Para fallar rápido si no se encuentra la configuración
+  
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:default}
+    group:
+      default: desa02,dev # Si quiere registrarlo en Admin server debe agregar el perfil admin
+
+entity:
+  scan:
+    packages: cr.ac.una.proyectobase.domain,cr.ac.una.springnova.domain

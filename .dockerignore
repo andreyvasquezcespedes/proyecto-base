@@ -1,0 +1,22 @@
+# Evita enviar el target de todos los módulos
+**/target/
+
+# Archivos de control de versiones y metadatos
+.git
+.gitignore
+
+# Archivos del sistema
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Archivos innecesarios
+*.log
+*.md
+*.bak
+*.swp
+*.tmp
+
+# Variables de entorno locales
+.env
